@@ -1,0 +1,14 @@
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\bin\Debug\net8.0\For-the-Love-of-Products.exe
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\bin\Debug\net8.0\For-the-Love-of-Products.deps.json
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\bin\Debug\net8.0\For-the-Love-of-Products.runtimeconfig.json
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\bin\Debug\net8.0\For-the-Love-of-Products.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\bin\Debug\net8.0\For-the-Love-of-Products.pdb
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.AssemblyInfoInputs.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.AssemblyInfo.cs
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.csproj.CoreCompileInputs.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\refint\For-the-Love-of-Products.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.pdb
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\For-the-Love-of-Products.genruntimeconfig.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\for-the-love-of-products\For-the-Love-of-Products\obj\Debug\net8.0\ref\For-the-Love-of-Products.dll
